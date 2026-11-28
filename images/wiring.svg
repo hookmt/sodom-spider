@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+<rect width="1500" height="900" fill="#f7f8fa"/>
+<style>
+text{font-family:Arial,sans-serif;fill:#17212b}.title{font-size:30px;font-weight:bold}.sub{font-size:17px;fill:#394957}.head{font-size:23px;font-weight:bold}.txt{font-size:18px}.small{font-size:15px}.tiny{font-size:13px}.box{fill:white;stroke:#34495e;stroke-width:2}.sig{stroke:#1565c0;stroke-width:4;fill:none}.pwr{stroke:#c62828;stroke-width:4;fill:none}.gnd{stroke:#455a64;stroke-width:4;fill:none}.audio{stroke:#7b1fa2;stroke-width:4;fill:none}.note{fill:#fff8e1;stroke:#ef6c00;stroke-width:2}.port{fill:#e3f2fd;stroke:#1565c0;stroke-width:2}
+</style>
+<text x="40" y="52" class="title">ESP32-S3 and PCM5102A: I²S wiring</text>
+<text x="40" y="84" class="sub">Reference wiring for a tested audio setup.</text>
+
+<rect x="45" y="135" width="370" height="500" rx="16" class="box"/>
+<text x="75" y="178" class="head">Waveshare ESP32-S3</text>
+<text x="75" y="211" class="small">DEV-KIT-N16R8-M</text>
+<text x="75" y="272" class="txt">GPIO12</text>
+<text x="75" y="337" class="txt">GPIO11</text>
+<text x="75" y="402" class="txt">GPIO8</text>
+<text x="75" y="477" class="txt">5V / VBUS</text>
+<text x="75" y="552" class="txt">GND</text>
+<text x="75" y="608" class="small">Power through a USB-C port</text>
+
+<rect x="565" y="135" width="375" height="500" rx="16" class="box"/>
+<text x="595" y="178" class="head">Breakout PCM5102A</text>
+<text x="595" y="272" class="txt">BCK / BCLK</text>
+<text x="595" y="337" class="txt">LCK / LRCK / WS</text>
+<text x="595" y="402" class="txt">DIN</text>
+<text x="595" y="477" class="txt">VIN</text>
+<text x="595" y="552" class="txt">GND</text>
+<rect x="590" y="575" width="325" height="42" rx="8" class="port"/>
+<text x="608" y="603" class="small">Stereo TRS line output</text>
+
+<path d="M415 265 H565" class="sig"/><text x="430" y="250" class="small">BCLK</text>
+<path d="M415 330 H565" class="sig"/><text x="430" y="315" class="small">LRCLK</text>
+<path d="M415 395 H565" class="sig"/><text x="430" y="380" class="small">I²S DATA</text>
+<path d="M415 470 H565" class="pwr"/><text x="430" y="455" class="small">5 V</text>
+<path d="M415 545 H565" class="gnd"/><text x="430" y="530" class="small">common ground</text>
+
+<rect x="1090" y="225" width="365" height="270" rx="16" class="box"/>
+<text x="1120" y="270" class="head">Powered speakers</text>
+<text x="1120" y="315" class="txt">Line input</text>
+<text x="1120" y="360" class="txt">Stereo TRS cable</text>
+<text x="1120" y="397" class="small">3.5 mm, 3 contacts</text>
+<text x="1120" y="455" class="small">Do not connect passive speakers</text>
+<path d="M940 596 H1010 V360 H1090" class="audio"/>
+<text x="947" y="582" class="small">Analog L/R audio</text>
+
+<rect x="45" y="690" width="1410" height="160" rx="14" class="note"/>
+<text x="75" y="730" class="head">Reference wiring and precautions</text>
+<text x="75" y="767" class="txt">DAC GND to ESP32 GND; FLT and DEMP externally connected to ground.</text>
+<text x="75" y="801" class="txt">FMT/XSMT and solder bridges: verify your board documentation. MCLK not connected.</text>
+<text x="75" y="832" class="small">DAC VIN = 5 V; do not connect 5 V to GPIO or 3V3.</text>
+</svg>

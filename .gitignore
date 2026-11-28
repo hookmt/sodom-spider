@@ -1,0 +1,8 @@
+.env
+*.db
+*.sqlite*
+secrets.yaml
+.esphome/
+__pycache__/
+*.log
+_work/
