@@ -6,7 +6,7 @@ Spider to sieciowy odtwarzacz muzyki współpracujący z Home Assistantem i Musi
 
 Możesz sterować odtwarzaniem przez Music Assistanta, z Home Assistanta lub za pomocą odpowiednio skonfigurowanego asystenta głosowego. Dzięki wtyczce Spotify Connect w Music Assistancie Spider może też pojawić się na liście urządzeń w aplikacji Spotify.
 
-Przetwornik cyfrowo-analogowy PCM5102A dostarcza sygnał stereo do Twojego sprzętu audio. W instalacji autora Spider zapewnia bardzo dobrą jakość dźwięku. Obsługuje strumienie FLAC; jakość końcowa zależy od źródła, ustawień i całej drogi odtwarzania. Spotify Lossless wymaga zgodnego konta, nagrania i konfiguracji, a bezstratnego przesyłu w całym torze Spidera nie potwierdzono.
+Przetwornik cyfrowo-analogowy PCM5102A dostarcza sygnał stereo do Twojego sprzętu audio. W instalacji autora Spider zapewnia bardzo dobrą jakość dźwięku. Music Assistant może przesyłać do Spidera dźwięk w bezstratnym formacie FLAC; jakość końcowa zależy od źródła, ustawień i całej drogi odtwarzania. Spotify Lossless wymaga zgodnego konta, nagrania i konfiguracji, a bezstratnego przesyłu w całym torze Spidera nie potwierdzono.
 
 ## Your music at home, controlled through Home Assistant
 
@@ -14,7 +14,7 @@ Spider is a network music player that works with Home Assistant and Music Assist
 
 Control playback from Music Assistant, Home Assistant or a suitably configured voice assistant. With Music Assistant's Spotify Connect plugin, Spider can also appear in the Spotify app's device list.
 
-The PCM5102A digital-to-analog converter supplies a stereo signal to your audio equipment. In the author's setup, Spider delivers very good sound. It supports FLAC streams; the final quality depends on the source, settings and entire playback chain. Spotify Lossless requires a compatible account, track and configuration; lossless delivery throughout Spider's full audio path has not been verified.
+The PCM5102A digital-to-analog converter supplies a stereo signal to your audio equipment. In the author's setup, Spider delivers very good sound. Music Assistant can send audio to Spider in the lossless FLAC format; the final quality depends on the source, settings and entire playback chain. Spotify Lossless requires a compatible account, track and configuration; lossless delivery throughout Spider's full audio path has not been verified.
 
 Spider is a DIY stereo network audio receiver built with a Waveshare ESP32-S3 board and a PCM5102A DAC. It integrates with Home Assistant and Music Assistant and supplies line-level audio to powered speakers.
 
